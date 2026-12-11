@@ -4,13 +4,13 @@ import WebKit
 /// Polar's embedded checkout, in a window of Lector's own.
 ///
 /// The page is Polar's embed script around a checkout link, loaded as if it came from
-/// magicelklabs.com: Polar only lets the hosts listed under its Embedding settings frame a
+/// wodiom.com: Polar only lets the hosts listed under its Embedding settings frame a
 /// checkout, and the site is one of them. After payment the checkout moves on to Polar's
 /// customer portal, where the buyer gets the key with the code Polar emails them.
 @MainActor
 final class CheckoutWindow: NSObject, NSWindowDelegate, WKScriptMessageHandler, WKUIDelegate {
     private static var open: CheckoutWindow?
-    private static let origin = URL(string: "https://magicelklabs.com/lector/")!
+    private static let origin = URL(string: "https://wodiom.com/lector/")!
     /// How long the checkout gets to appear before the link opens in the browser instead.
     private static let loadTimeout: Duration = .seconds(20)
 
