@@ -1,8 +1,8 @@
 {
   "fill" : {
     "linear-gradient" : [
-      "display-p3:0.22753,0.11417,0.10481,1.00000",
-      "display-p3:0.13474,0.04124,0.06076,1.00000"
+      "display-p3:0.24491,0.10410,0.14736,1.00000",
+      "display-p3:0.12672,0.03883,0.06540,1.00000"
     ]
   },
   "groups" : [
@@ -11,14 +11,14 @@
         {
           "blend-mode" : "normal",
           "fill" : "none",
-          "glass" : false,
-          "image-name" : "lectern.png",
-          "name" : "lectern",
+          "glass" : true,
+          "image-name" : "tablet.png",
+          "name" : "tablet",
           "position" : {
-            "scale" : 1,
+            "scale" : 0.9,
             "translation-in-points" : [
-              11,
-              21
+              0,
+              0
             ]
           }
         }

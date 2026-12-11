@@ -1,12 +1,12 @@
 {
   "images": [
     {
-      "filename": "lectern@1x.png",
+      "filename": "tablet@1x.png",
       "idiom": "universal",
       "scale": "1x"
     },
     {
-      "filename": "lectern@2x.png",
+      "filename": "tablet@2x.png",
       "idiom": "universal",
       "scale": "2x"
     }

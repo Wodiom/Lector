@@ -5,7 +5,7 @@ struct LectorApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) private var delegate
 
     var body: some Scene {
-        // The icon's lectern as a template image, so it takes the menu bar's own colour.
+        // The icon's tablet as a template image, carvings cut out, so it takes the menu bar's own colour.
         MenuBarExtra(AppConstants.name, image: "MenuBarIcon") {
             // Locked until Screen Recording is allowed: nothing else can work without it.
             if !delegate.permissions.hasScreenRecording {

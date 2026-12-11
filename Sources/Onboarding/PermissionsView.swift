@@ -14,13 +14,13 @@ struct OnboardingView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 22) {
             HStack(spacing: 14) {
-                // The lectern alone, as Viaduct shows its arches: the Dock's rounded
+                // The tablet alone, as Viaduct shows its arches: the Dock's rounded
                 // square around it would be a box in a window.
-                Image("Lectern")
+                Image("Tablet")
                     .resizable()
                     .scaledToFit()
                     .frame(width: 56, height: 56)
-                // The one serif in the app: the wordmark of a reader's lectern.
+                // The one serif in the app, the wordmark beside the carved tablet.
                 Text(AppConstants.name)
                     .font(.system(size: 30, weight: .semibold, design: .serif))
             }
