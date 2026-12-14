@@ -19,6 +19,10 @@
 
 </div>
 
+A Japanese game menu, translated in place with ⌘⇧1:
+
+https://github.com/user-attachments/assets/dd051cfc-668d-4cfd-9719-c7e9d26302dd
+
 ## Install
 
 Download [Lector.dmg](https://github.com/Wodiom/Lector/releases/latest/download/Lector.dmg),
@@ -60,7 +64,11 @@ the keys.
 Press Tab to translate what you grabbed, right there. Lector doesn't capture or
 read it again, and from then on it works like ⌘⇧1.
 
+https://github.com/user-attachments/assets/f8453627-6e4b-4bc9-a1a3-ba9007dce2d9
+
 ## Translate with ⌘⇧1
+
+https://github.com/user-attachments/assets/ea15bee3-faa2-4819-ab5b-ad21ce6ce893
 
 Same crosshair. Lector paints the translation over the original, a bit like
 Google Lens: each paragraph is covered in its own background colour and
