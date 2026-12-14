@@ -1,14 +1,30 @@
-# Lector
+<div align="center">
 
-Grab or translate any text on your Mac's screen: a game menu, a scanned PDF, a
-video subtitle, an app in a language you don't read.
+<h1>Lector</h1>
 
-Lector sits in the menu bar. Press ⌘⇧2 to copy text from any part of the
-screen, ⌘⇧1 to read it translated right where it is, or ⌘⇧9 to keep an area
-translated as its text changes. All three open macOS's own ⌘⇧4 crosshair, and
-Lector reads and translates the text on your Mac.
+<p>Grab or translate any text on your Mac's screen: a game menu, a scanned PDF, a video subtitle, an app in a language you don't read.</p>
 
-More at [wodiom.com/lector](https://wodiom.com/lector/).
+<a href="https://wodiom.com/lector/"><img src="https://wodiom.com/lector/assets/lector-og.jpg" alt="Lector translating text in place on a Mac screen" width="800"></a>
+
+<p>
+  <a href="https://github.com/Wodiom/Lector/releases/latest"><b>Download</b></a> ·
+  <a href="https://wodiom.com/lector/"><b>Website</b></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/macOS-15%2B-blue" alt="macOS 15 or later">
+  <a href="https://github.com/Wodiom/Lector/releases/latest"><img src="https://img.shields.io/github/v/release/Wodiom/Lector" alt="Latest release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Shield%201.0.0-lightgrey" alt="License: PolyForm Shield 1.0.0"></a>
+</p>
+
+</div>
+
+## Install
+
+Download [Lector.dmg](https://github.com/Wodiom/Lector/releases/latest/download/Lector.dmg),
+open it and drag Lector to Applications. Lector updates itself: from the second
+launch it asks whether to check for updates, and then installs them in the
+background. Settings › General can turn that off or check now.
 
 ## Requirements
 
@@ -17,12 +33,17 @@ More at [wodiom.com/lector](https://wodiom.com/lector/).
   and macOS needs the app relaunched after you grant it. Until then Lector is
   locked: its menu offers only to allow it. Lector doesn't need Accessibility.
 
-## Install
+## What it does
 
-Download [Lector.dmg](https://github.com/magicelk235/Lector/releases/latest/download/Lector.dmg),
-open it and drag Lector to Applications. Lector updates itself: from the second
-launch it asks whether to check for updates, and then installs them in the
-background. Settings › General can turn that off or check now.
+Lector sits in the menu bar. All three shortcuts open macOS's own ⌘⇧4
+crosshair, and Lector reads and translates the text on your Mac.
+
+- ⌘⇧2 copies text from any part of the screen.
+- ⌘⇧1 shows it translated right where it is.
+- ⌘⇧9 keeps an area translated as its text changes (beta).
+- Right-click a word to look it up, or add it to the app's glossary.
+- It reads Latin, Cyrillic, Chinese, Japanese and Korean, plus Hebrew, Arabic,
+  Persian, the Indic scripts, Greek, Thai and more.
 
 ## Grab text with ⌘⇧2
 
@@ -234,6 +255,12 @@ whether there's a new version. Your text never leaves the Mac.
 - Offline translation between two languages that aren't English goes through
   English, which loses some nuance.
 
+## Feedback and contributing
+
+Found a bug, or text Lector reads or translates wrong?
+[Open an issue](https://github.com/Wodiom/Lector/issues). See
+[CONTRIBUTING.md](CONTRIBUTING.md) for what to include and how to send a fix.
+
 ## Security
 
 Please report vulnerabilities privately, as described in
@@ -241,10 +268,8 @@ Please report vulnerabilities privately, as described in
 
 ## License
 
-Licensed under the [PolyForm Shield License 1.0.0](LICENSE). Copyright (c) 2026
-Yehonatan Cohen (magicelk235). You may use, modify and share Lector, but you may
-not use it to build a product that competes with Lector or with the author's
-other products.
+PolyForm Shield 1.0.0: free to use and modify; you can't use it to build a
+competing product. See [LICENSE](LICENSE). Copyright (c) 2026 Wodiom.
 
 Tesseract, Leptonica, ONNX Runtime and the Opus-MT models keep their own
 licenses. Those are in `Vendor/licenses`, ship inside the app, and are shown in

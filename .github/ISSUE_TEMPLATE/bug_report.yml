@@ -1,0 +1,37 @@
+name: Bug report
+description: Something in Lector doesn't work the way it should.
+labels: [bug]
+body:
+  - type: input
+    id: app-version
+    attributes:
+      label: Lector version
+      description: Select Lector in Applications and press ⌘I to see it.
+      placeholder: "1.2.1"
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      description: Apple menu > About This Mac.
+      placeholder: "macOS 15.5"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What did you expect, and what did you see instead? For a wrong read or translation, name the languages and attach a screenshot of the original text if you can share it.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a page in Japanese
+        2. Press ⌘⇧1 and drag around the text
+        3. ...
+    validations:
+      required: true
