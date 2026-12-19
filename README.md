@@ -4,11 +4,11 @@
 
 <p>Grab or translate any text on your Mac's screen: a game menu, a scanned PDF, a video subtitle, an app in a language you don't read.</p>
 
-<a href="https://wodiom.com/lector/"><img src="https://wodiom.com/lector/assets/lector-og.jpg" alt="Lector translating text in place on a Mac screen" width="800"></a>
+<a href="https://wodiom.com/lector/?utm_source=github&utm_medium=readme&utm_campaign=lector"><img src="https://wodiom.com/lector/assets/lector-og.jpg" alt="Lector translating text in place on a Mac screen" width="800"></a>
 
 <p>
   <a href="https://github.com/Wodiom/Lector/releases/latest"><b>Download</b></a> ·
-  <a href="https://wodiom.com/lector/"><b>Website</b></a>
+  <a href="https://wodiom.com/lector/?utm_source=github&utm_medium=readme&utm_campaign=lector"><b>Website</b></a>
 </p>
 
 <p>
@@ -187,10 +187,10 @@ translation.
 | Live translation (beta) | No | No | Yes |
 
 Text and Translate are one-time purchases through Polar:
-[buy Text](https://buy.polar.sh/polar_cl_tkgqF9gxvlZNU5Ge769WkrAE6Slzsr5e2PmnI4HV1NT) or
-[buy Translate](https://buy.polar.sh/polar_cl_DRiORzR9dAEomeWXX9oMsMB5YfOMM0lEn58xm0dzoKs).
+[buy Text](https://buy.polar.sh/polar_cl_tkgqF9gxvlZNU5Ge769WkrAE6Slzsr5e2PmnI4HV1NT?utm_source=github&utm_medium=readme&utm_campaign=lector) or
+[buy Translate](https://buy.polar.sh/polar_cl_DRiORzR9dAEomeWXX9oMsMB5YfOMM0lEn58xm0dzoKs?utm_source=github&utm_medium=readme&utm_campaign=lector).
 A Text license can be upgraded to Translate for $6 with the
-[upgrade](https://buy.polar.sh/polar_cl_AI6jll9ffzZxapGmXkblVNZEQE0yecYUrLbcU2qceSe).
+[upgrade](https://buy.polar.sh/polar_cl_AI6jll9ffzZxapGmXkblVNZEQE0yecYUrLbcU2qceSe?utm_source=github&utm_medium=readme&utm_campaign=lector).
 Polar emails you a link to your purchase, and the key is there. Paste it into
 Settings › License; for an upgrade, enter the Text key first, then the upgrade
 key. Keys bought on Gumroad before the move keep working.
